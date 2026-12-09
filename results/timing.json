@@ -1,0 +1,187 @@
+{
+  "python": "CPython 3.12.16",
+  "full": {
+    "100": {
+      "count_naive": {
+        "seconds": 0.00010391317875213411,
+        "repeats": 7,
+        "batch": 593
+      },
+      "count_fastpow": {
+        "seconds": 1.8348429916316835e-05,
+        "repeats": 7,
+        "batch": 956
+      },
+      "count_iter": {
+        "seconds": 3.7940984337188218e-06,
+        "repeats": 7,
+        "batch": 7853
+      }
+    },
+    "300": {
+      "count_naive": {
+        "seconds": 0.001122177923077262,
+        "repeats": 7,
+        "batch": 52
+      },
+      "count_fastpow": {
+        "seconds": 5.307274497258802e-05,
+        "repeats": 7,
+        "batch": 1094
+      },
+      "count_iter": {
+        "seconds": 1.3366562865122228e-05,
+        "repeats": 7,
+        "batch": 3937
+      }
+    },
+    "1000": {
+      "count_naive": {
+        "seconds": 0.020442838000008123,
+        "repeats": 7,
+        "batch": 3
+      },
+      "count_fastpow": {
+        "seconds": 0.00027245583690994787,
+        "repeats": 7,
+        "batch": 233
+      },
+      "count_iter": {
+        "seconds": 5.6419471575014935e-05,
+        "repeats": 7,
+        "batch": 1073
+      }
+    },
+    "3000": {
+      "count_naive": {
+        "seconds": 0.21744931699998915,
+        "repeats": 7,
+        "batch": 1
+      },
+      "count_fastpow": {
+        "seconds": 0.001032819874999813,
+        "repeats": 7,
+        "batch": 64
+      },
+      "count_iter": {
+        "seconds": 0.00018081151923079195,
+        "repeats": 7,
+        "batch": 364
+      }
+    },
+    "10000": {
+      "count_naive": {
+        "seconds": 2.1297191479999924,
+        "repeats": 3,
+        "batch": 1
+      },
+      "count_fastpow": {
+        "seconds": 0.004440968625001318,
+        "repeats": 7,
+        "batch": 16
+      },
+      "count_iter": {
+        "seconds": 0.000598556027777664,
+        "repeats": 7,
+        "batch": 108
+      }
+    }
+  },
+  "sparse": {
+    "1000": {
+      "count_sp_naive": {
+        "seconds": 0.00974974428571532,
+        "repeats": 7,
+        "batch": 7
+      },
+      "count_sp_fastpow": {
+        "seconds": 0.00016510768821290998,
+        "repeats": 7,
+        "batch": 263
+      },
+      "count_sp_iter": {
+        "seconds": 0.00010557511604093298,
+        "repeats": 7,
+        "batch": 586
+      }
+    },
+    "100000": {
+      "count_sp_naive": {
+        "seconds": 1.1414660480000123,
+        "repeats": 3,
+        "batch": 1
+      },
+      "count_sp_fastpow": {
+        "seconds": 0.0004074687161289236,
+        "repeats": 7,
+        "batch": 155
+      },
+      "count_sp_iter": {
+        "seconds": 0.005612269090908678,
+        "repeats": 7,
+        "batch": 11
+      }
+    },
+    "10000000": {
+      "count_sp_naive": {
+        "estimated_seconds": 114.14886042759304,
+        "calibration_b": 100000
+      },
+      "count_sp_fastpow": {
+        "seconds": 0.0005365627317073132,
+        "repeats": 7,
+        "batch": 82
+      },
+      "count_sp_iter": {
+        "seconds": 0.6249698480000063,
+        "repeats": 3,
+        "batch": 1
+      }
+    },
+    "1000000000": {
+      "count_sp_naive": {
+        "estimated_seconds": 11414.888298386895,
+        "calibration_b": 100000
+      },
+      "count_sp_fastpow": {
+        "seconds": 0.0007300698139535233,
+        "repeats": 7,
+        "batch": 86
+      },
+      "count_sp_iter": {
+        "estimated_seconds": 62.49699098720275,
+        "calibration_b": 10000000
+      }
+    },
+    "1000000000000": {
+      "count_sp_naive": {
+        "estimated_seconds": 11414888.32114823,
+        "calibration_b": 100000
+      },
+      "count_sp_fastpow": {
+        "seconds": 0.0018347813030304264,
+        "repeats": 7,
+        "batch": 33
+      },
+      "count_sp_iter": {
+        "estimated_seconds": 62496.99104963724,
+        "calibration_b": 10000000
+      }
+    },
+    "1000000000000000": {
+      "count_sp_naive": {
+        "estimated_seconds": 11414888321.17099,
+        "calibration_b": 100000
+      },
+      "count_sp_fastpow": {
+        "seconds": 0.0024233614166675466,
+        "repeats": 7,
+        "batch": 24
+      },
+      "count_sp_iter": {
+        "estimated_seconds": 62496991.04969968,
+        "calibration_b": 10000000
+      }
+    }
+  }
+}
